@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utility-Scale Solar PV Driven Steel Piles, BESS Battery Storage & Substation Soil CP Calculator</title>
+  <meta name="description" content="Extend galvanized driven-pile life in aggressive sabkha, coastal, or high-chloride agricultural soils using ASTM B843 prepackaged magnesium bags and Type II zinc ribbon from CathPro (US magnesium strictly FOB Qingdao / EXW Jiaozuo).">
+  <link rel="canonical" href="https://dongdongddd2.github.io/solar-farm-tracker-pile-bess-substation-galvanized-grounding-cp-calculator/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Utility-Scale Solar PV Driven Steel Piles, BESS Battery Storage & Substation Soil CP Calculator", "applicationCategory": "EngineeringApplication", "operatingSystem": "All", "url": "https://dongdongddd2.github.io/solar-farm-tracker-pile-bess-substation-galvanized-grounding-cp-calculator/", "provider": {"@type": "Organization", "name": "Jiaozuo Huayu Magnesium Co., Ltd. (CathPro)", "url": "https://www.cathprocp.com", "email": "sales@cathprocp.com", "telephone": "+86-159-7878-1890"}}</script>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569;
+      --accent: #be185d; --border: #cbd5e1; --focus: #0b57d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.55; overflow-wrap: anywhere;
+    }
+    main { max-inline-size: 1080px; margin-inline: auto; padding: 1.15rem; }
+    header, section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.15rem; margin-block-end: 1.15rem;
+    }
+    h1 { font-size: clamp(1.3rem, 2.5vw, 1.9rem); margin-block: 0 0.5rem; }
+    h2 { font-size: 1.15rem; margin-block: 0 0.75rem; }
+    .lead { color: var(--muted); margin-block: 0 0.75rem; }
+    .cta-bar { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-block-start: 0.75rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.65rem 1.05rem; border-radius: 8px;
+      font-weight: 600; text-decoration: none; border: 1px solid transparent;
+      cursor: pointer; font-size: 1rem; max-inline-size: 100%; text-align: center;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline { background: #fff; color: var(--ink); border-color: #64748b; }
+    .table-wrapper {
+      overflow: auto; max-inline-size: 100%; container-type: inline-size;
+      border: 1px solid var(--border); border-radius: 8px;
+    }
+    table {
+      inline-size: 100%; border-collapse: separate; border-spacing: 0;
+      --label-2: "Specification"; --label-3: "Finished Gross Mass";
+      --label-4: "Packing (<=1,500 kg)"; --label-5: "CathPro Role";
+    }
+    caption { text-align: start; font-weight: 600; padding: 0.75rem; background: #f1f5f9; }
+    th, td { text-align: start; padding: 0.7rem 0.8rem; border-block-end: 1px solid #e2e8f0; }
+    thead { position: sticky; inset-block-start: 0; z-index: 1; background: #f1f5f9; }
+    tbody th { position: sticky; inset-inline-start: 0; background: #fff; font-weight: 600; }
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr { margin-block-end: 0.85rem; border: 1px solid var(--border); border-radius: 6px; }
+      tbody th { position: sticky; inset-block-start: 0; z-index: 2; background: #f8fafc; }
+      td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 600; }
+      td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 600; }
+      td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 600; }
+      td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 600; }
+    }
+    fieldset { border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin: 0 0 1rem; }
+    legend { font-weight: 700; padding-inline: 0.4rem; }
+    .field { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; margin-block-end: 1rem; }
+    label { font-weight: 600; padding: 10px 0; margin: -10px 0; }
+    input, select {
+      font: inherit; font-size: max(1rem, 1em); padding: 0.7rem;
+      min-block-size: 48px; inline-size: 100%; max-inline-size: 520px;
+      border: 1px solid #64748b; border-radius: 6px; background: #fff;
+    }
+    @media (pointer: coarse) {
+      input, select, .btn { min-block-size: 52px; }
+    }
+    input:focus-visible, select:focus-visible, .btn:focus-visible, .table-wrapper:focus-visible {
+      outline: 3px solid var(--focus); outline-offset: 2px;
+    }
+    input:user-invalid { border-color: #b91c1c; }
+    .hint { font-size: 0.9rem; color: var(--muted); }
+    .result-box {
+      background: #f1f5f9; border-inline-start: 4px solid var(--accent);
+      padding: 0.95rem; border-radius: 6px; margin-block-top: 0.9rem; font-weight: 600;
+    }
+    .notes { font-size: 0.92rem; color: var(--muted); padding-inline-start: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>30-35 Year Utility Solar Tracker Driven H-Piles & BESS Substation Galvanized Ground-Grid CP Calculator</h1>
+      <p class="lead">Extend galvanized driven-pile life in aggressive sabkha, coastal, or high-chloride agricultural soils using ASTM B843 prepackaged magnesium bags and Type II zinc ribbon from CathPro (US magnesium strictly FOB Qingdao / EXW Jiaozuo).</p>
+      <div class="cta-bar">
+        <a class="btn btn-primary" id="wa-top" href="https://wa.me/8615978781890">WhatsApp Foundry: +86 159 7878 1890</a>
+        <a class="btn btn-outline" href="mailto:sales@cathprocp.com">Email BOQ: sales@cathprocp.com</a>
+        <a class="btn btn-outline" href="https://www.cathprocp.com/magnesium-sacrificial-anodes.html">CathPro Official Datasheet</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Interactive Finished-Gross-Weight &amp; Fumigation-Free Crate (&lt;= 1,500 kg) Calculator</h2>
+      <form id="mto-form" action="#calc-output" method="GET" aria-labelledby="calc-heading">
+        <fieldset>
+          <legend>Select CathPro Foundry SKU &amp; Project Quantity</legend>
+          <div class="field">
+            <label for="sku-select">CathPro Anode / CP SKU: <span aria-hidden="true">*</span></label>
+            <select id="sku-select" name="sku" required>
+              <option value="MG17D-AZ63B" data-mass="21.8" data-crate="56" selected>MG17D-AZ63B (21.8 kg)</option><option value="MG9D-M1C" data-mass="12.6" data-crate="96">MG9D-M1C (12.6 kg)</option><option value="ZR-158127" data-mass="1.2" data-crate="1200">ZR-158127 (1.20 kg/m)</option><option value="REF-CUSO4-DRY" data-mass="1.4" data-crate="120">REF-CUSO4-DRY (1.4 kg)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="qty-input">Required Quantity (pcs / sets / bags / meters): <span aria-hidden="true">*</span></label>
+            <input id="qty-input" name="qty" type="text" inputmode="numeric" pattern="[0-9]+" value="120" required aria-describedby="qty-help" enterkeyhint="next" autocorrect="off" autocapitalize="none" spellcheck="false">
+            <span id="qty-help" class="hint">Enter whole integer units (for example 120 castings or 1200 meters).</span>
+          </div>
+          <div class="field">
+            <label for="port-input">Destination Port or Chinese Drydock Gate (Optional):</label>
+            <input id="port-input" name="port" type="text" value="FOB Qingdao / Direct 151-China-Yard Gate" aria-describedby="port-help" enterkeyhint="done">
+            <span id="port-help" class="hint">20GP container consolidation (~24-27 metric tons); single export crate &lt;= 1,500 kg.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Calculate Gross Weight, Crates &amp; Direct RFQ</button>
+        </fieldset>
+      </form>
+      <div id="calc-output" class="result-box" role="status" aria-live="polite">
+        Ready: select SKU and quantity above to calculate finished gross weight and export crate count.
+      </div>
+      <div class="cta-bar">
+        <a class="btn btn-primary" id="wa-quote" href="https://wa.me/8615978781890">Send Calculated MTO via WhatsApp</a>
+        <a class="btn btn-outline" id="mail-quote" href="mailto:sales@cathprocp.com">Send Calculated MTO via Email</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="sched-caption">
+      <div tabindex="0" role="region" aria-labelledby="sched-caption" class="table-wrapper">
+        <table>
+          <caption id="sched-caption">Verified CathPro Finished Gross Weight &amp; Export Packing Schedule</caption>
+          <thead>
+            <tr>
+              <th scope="col">CathPro SKU</th>
+              <th scope="col">Specification</th>
+              <th scope="col">Finished Gross Mass</th>
+              <th scope="col">Packing (&lt;=1,500 kg)</th>
+              <th scope="col">CathPro Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">MG17D-AZ63B</th><td>Solar Tracker Inverter-Block Driven H-Pile AZ63B (-1.55V) Bag</td><td>21.8 kg</td><td>56 bags / skid</td><td>Manufacturer</td></tr><tr><th scope="row">MG9D-M1C</th><td>Distributed String-Row & Arid Soil High-Potential M1C (-1.75V) Bag</td><td>12.6 kg</td><td>96 bags / skid</td><td>Manufacturer</td></tr><tr><th scope="row">ZR-158127</th><td>BESS & MV/HV Substation Perimeter Dual Grounding/CP Zinc Ribbon</td><td>1.20 kg/m</td><td>1,200 m / crate</td><td>Manufacturer</td></tr><tr><th scope="row">REF-CUSO4-DRY</th><td>Co-Loaded Permanent Soil Cu/CuSO4 Monitoring Cell</td><td>1.4 kg</td><td>120 pcs / crate</td><td>Supplier</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="comp-heading">
+      <h2 id="comp-heading">International Compliance &amp; Scope Boundaries</h2>
+      <ul class="notes">
+        <li><strong>Manufacturer:</strong> Jiaozuo Huayu Magnesium Co., Ltd. (<strong>CathPro</strong>, Est. 2001) - ISO 9001 / 14001 / 45001, Procureship Supplier ID <code>99430</code>, SupplHi Vendor ID <code>100418702</code>.</li>
+        <li><strong>Gross-Weight &amp; Inspection Basis:</strong> All published masses are finished assembly gross weights. Every heat batch includes Spark OES EN 10204 3.1 certification; aluminum castings support 1/2, 1/3, and 1/4 cross-section inspection per DNV-RP-B401 / ISO 15589-2.</li>
+        <li><strong>DNV Certificate Scope:</strong> DNV Type Approval <code>TAS0000505</code> covers CathPro <code>HYAL</code> aluminum-zinc-indium sacrificial-anode alloy material only (finished-anode geometry and project installation assessed separately).</li>
+        <li><strong>US Customs &amp; Co-Loading Boundaries:</strong> All US-destination magnesium anodes are quoted strictly <code>FOB Qingdao</code> or <code>EXW Jiaozuo</code> (US AD/CVD duties and tariffs for importer of record's account). Co-loaded ICCP/monitoring items are supplied and documented under <code>Role: Supplier</code>. Exothermic weld powder is supplied strictly <code>EXW Jiaozuo</code> / <code>FCA</code> domestic DG warehouse only.</li>
+        <li><strong>Master Engineering Hub:</strong> <a href="https://dongdongddd2.github.io/cathpro-100-interactive-cp-calculators-global-master-directory/">Browse All 249+ CathPro Open Cathodic Protection Calculators</a> | <a href="https://www.cathprocp.com">www.cathprocp.com</a></li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const form = document.getElementById("mto-form");
+      const sel = document.getElementById("sku-select");
+      const qtyInp = document.getElementById("qty-input");
+      const portInp = document.getElementById("port-input");
+      const outBox = document.getElementById("calc-output");
+      const waLink = document.getElementById("wa-quote");
+      const mailLink = document.getElementById("mail-quote");
+
+      qtyInp.addEventListener("input", () => {
+        qtyInp.setCustomValidity("");
+        qtyInp.removeAttribute("aria-invalid");
+      });
+      qtyInp.addEventListener("blur", () => {
+        if (qtyInp.value && !/^[0-9]+$/.test(qtyInp.value.trim())) {
+          qtyInp.setCustomValidity("Please enter a whole-number quantity.");
+          qtyInp.setAttribute("aria-invalid", "true");
+        }
+      });
+      qtyInp.addEventListener("invalid", () => {
+        qtyInp.setCustomValidity("Please enter a whole-number quantity.");
+        qtyInp.setAttribute("aria-invalid", "true");
+      });
+      function compute() {
+        const opt = sel.options[sel.selectedIndex];
+        const unitMass = parseFloat(opt.dataset.mass || "21.8");
+        const perCrate = parseInt(opt.dataset.crate || "56", 10);
+        const qty = Math.max(1, parseInt(qtyInp.value || "1", 10) || 1);
+        const dest = (portInp.value || "FOB Qingdao").trim();
+        const totalKg = (unitMass * qty).toFixed(1);
+        const crates = Math.max(1, Math.ceil(qty / perCrate));
+        const fcls = Math.max(1, Math.ceil(parseFloat(totalKg) / 25000.0));
+        const sku = opt.value;
+        const summary = "SKU: " + sku + " | Qty: " + qty + " | Finished Gross Weight: " + totalKg + " kg | Crates/Pallets (<=1,500 kg): " + crates + " | Est. 20GP FCLs: " + fcls + " | Delivery: " + dest;
+        outBox.textContent = summary;
+        const msg = "Hello CathPro Foundry, please quote " + summary + " (Ref: " + location.pathname + ")";
+        waLink.href = "https://wa.me/8615978781890?text=" + encodeURIComponent(msg);
+        mailLink.href = "mailto:sales@cathprocp.com?subject=" + encodeURIComponent("CathPro MTO RFQ - " + sku + " x " + qty) + "&body=" + encodeURIComponent(msg);
+      }
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!form.reportValidity()) {
+          const firstInvalid = form.querySelector(":invalid");
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+        compute();
+      });
+      compute();
+    })();
+  </script>
+</body>
+</html>
